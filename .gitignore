@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+
+# ML artifacts
+artifacts/models/
+data/raw/
+mlruns/
+
+# Generated images
+*.png
+
+# Logs
+*.log
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model artifacts
+*.pkl
+
+# Dataset
+*.csv
+
+# MLflow SQLite
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
